@@ -2,6 +2,9 @@
 
 ## Membros
 
+### Product Owner / Orientador
+- Leonardo Silva da Gloria
+
 ### Team Leader / Analista de Negócios
 - Leonardo Rego Teixeira
 
