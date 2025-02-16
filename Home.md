@@ -1,4 +1,7 @@
 # Projeto de Sistema de Votação Online (Votify)
+O Votify é um projeto em grupo desenvolvido na faculdade Instituto Infnet no bloco de Engenharia Disciplinada de Softwares.
+
+O sistema tem como objetivo permitir enquetes / votações online de maneira fácil e prática.
 
 ## Membros
 
