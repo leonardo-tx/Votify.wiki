@@ -15,7 +15,7 @@ Os casos de uso designados para cada membro nesse ciclo são:
 - Criação de Enquetes (Em andamento)
 
 **Leonardo Rego Teixeira**
-- Cadastro de Usuário (Em andamento)
+- Cadastro de Usuário (Concluído)
 - Login de Usuário (Em andamento)
 
 **Luís Miguel Silva Amorim**
