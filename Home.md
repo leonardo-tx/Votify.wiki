@@ -16,6 +16,7 @@ O sistema tem como objetivo permitir enquetes / votações online de maneira fá
 
 ### Team Members
 - André Augusto Ferrarez
+- Bruno Thales dos Santos
 - Jonathan de Oliveira Scottini
 - José Luiz Barbosa Costa
 - Luís Miguel Silva Amorim
