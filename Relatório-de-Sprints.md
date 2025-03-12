@@ -20,7 +20,7 @@ Os casos de uso designados para cada membro nesse ciclo são:
 **Leonardo Rego Teixeira**
 - Cadastro de Usuário (Concluído)
 - Login de Usuário (Concluído)
-- Resgatar usuário atual (Concluído)
+- Resgatar usuário atual (Concluído) [Opcional / Não prioritária]
 
 **Luís Miguel Silva Amorim**
 - Resgatar todas as Enquetes de um Usuário (Em andamento)
@@ -32,4 +32,4 @@ Os casos de uso designados para cada membro nesse ciclo são:
 
 **Victor Matheus Paiva Vianna**
 - Arquitetura do projeto inicial (Concluído)
-- Resgatar usuário específico pelo id (Concluído)
+- Resgatar usuário específico pelo id (Concluído) [Opcional / Não prioritária]
