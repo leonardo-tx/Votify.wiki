@@ -7,16 +7,20 @@ Os casos de uso designados para cada membro nesse ciclo são:
 - Resgatar Enquetes ativas (Em andamento)
 - Resgatar Enquete específica (Em andamento)
 
+**Bruno Thales dos Santos**
+- Não conseguiu participar do primeiro sprint
+
 **Jonathan de Oliveira Scottini**
+- Criação de Enquetes (Em andamento)
 - Validação de E-mail (Em andamento)
-- Edição de Enquetes (Em andamento)
 
 **José Luiz Barbosa Costa**
-- Criação de Enquetes (Em andamento)
+- Edição de Enquetes (Em andamento)
 
 **Leonardo Rego Teixeira**
 - Cadastro de Usuário (Concluído)
-- Login de Usuário (Em andamento)
+- Login de Usuário (Concluído)
+- Resgatar usuário atual (Concluído)
 
 **Luís Miguel Silva Amorim**
 - Resgatar todas as Enquetes de um Usuário (Em andamento)
@@ -26,4 +30,6 @@ Os casos de uso designados para cada membro nesse ciclo são:
 - Recuperar Senha (Em andamento)
 - Cancelar Enquete (Em andamento)
 
-O **Victor Matheus Paiva Vianna** como está designado como Arquiteto, precisando criar o diagrama de classes e a estruturação inicial do projeto, não foi designado para nenhum caso de uso.
+**Victor Matheus Paiva Vianna**
+- Arquitetura do projeto inicial (Concluído)
+- Resgatar usuário específico pelo id (Concluído)
