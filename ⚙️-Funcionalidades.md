@@ -7,7 +7,7 @@
 multifatorial, caso necessário).
 
 ## 2.​ Criação de Votações:
-- Administradores podem criar novas votações definindo o título, descrição, data
+- Usuários podem criar novas votações definindo o título, descrição, data
 de início e término, e opções de votação.
 - Suporte para votação com múltiplas opções ou apenas uma opção de escolha.
 - Opções de votação anônima ou com registro dos usuários que participaram.
