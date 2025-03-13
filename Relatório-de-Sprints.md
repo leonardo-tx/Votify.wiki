@@ -11,7 +11,7 @@ Os casos de uso designados para cada membro nesse ciclo são:
 - Não conseguiu participar do primeiro sprint
 
 **Jonathan de Oliveira Scottini**
-- Criação de Enquetes (Em andamento)
+- Criação de Enquetes (Concluído)
 - Validação de E-mail (Em andamento)
 
 **José Luiz Barbosa Costa**
@@ -24,11 +24,12 @@ Os casos de uso designados para cada membro nesse ciclo são:
 
 **Luís Miguel Silva Amorim**
 - Resgatar todas as Enquetes de um Usuário (Em andamento)
-- Deletar conta de Usuário (Em andamento)
+- Deletar conta de Usuário (Concluído)
 
 **Maitê Mota Belo de Souza Silva**
-- Recuperar Senha (Em andamento)
+- Recuperar Senha (Concluído)
 - Cancelar Enquete (Em andamento)
+- Logout de usuário (Concluído) [Opcional / Não prioritária]
 
 **Victor Matheus Paiva Vianna**
 - Arquitetura do projeto inicial (Concluído)
