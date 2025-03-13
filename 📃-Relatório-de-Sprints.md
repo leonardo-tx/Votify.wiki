@@ -23,7 +23,7 @@ Os casos de uso designados para cada membro nesse ciclo são:
 - Resgatar usuário atual (Concluído) [Opcional / Não prioritária]
 
 **Luís Miguel Silva Amorim**
-- Resgatar todas as Enquetes de um Usuário (Em andamento)
+- Resgatar todas as Enquetes de um Usuário (Concluído)
 - Deletar conta de Usuário (Concluído)
 
 **Maitê Mota Belo de Souza Silva**
