@@ -83,10 +83,11 @@ mvn clean install
 <details>
   <summary><strong>4. Executar a API</strong></summary>
 
-#### Entre no diretório votify-api e execute:
+#### Entre no diretório raiz do projeto:
 ```
 cd votify-api
-mvn spring-boot:run
+mvn clean install
+mvn spring-boot:run -pl votify-api
 ```
 </details>
 
