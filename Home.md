@@ -21,7 +21,6 @@ O sistema tem como objetivo permitir enquetes / votações online de maneira fá
 - José Luiz Barbosa Costa
 - Luís Miguel Silva Amorim
 - Maitê Mota Belo de Souza Silva
-
 <details>
   <summary><strong>1. Visão Geral do Projeto</strong></summary>
 
@@ -83,19 +82,9 @@ mvn clean install
 <details>
   <summary><strong>4. Executar a API</strong></summary>
 
-#### Entre no diretório raiz do projeto:
+#### Entre no diretório votify-api e execute:
 ```
-mvn clean install -DskipTests
-mvn spring-boot:run -pl votify-api
-```
-</details>
-
-<details>
-  <summary><strong>5. Executar o Console</strong></summary>
-
-#### Entre no diretório raiz do projeto:
-```
-mvn clean install -DskipTests
-mvn clean compile exec:java -pl votify-console
+cd votify-api
+mvn spring-boot:run
 ```
 </details>
