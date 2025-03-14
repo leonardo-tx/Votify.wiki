@@ -85,7 +85,7 @@ mvn clean install
 
 #### Entre no diretório raiz do projeto:
 ```
-mvn clean install
+mvn clean install -DskipTests
 mvn spring-boot:run -pl votify-api
 ```
 </details>
@@ -95,7 +95,7 @@ mvn spring-boot:run -pl votify-api
 
 #### Entre no diretório raiz do projeto:
 ```
-mvn clean install
+mvn clean install -DskipTests
 mvn clean compile exec:java -pl votify-console
 ```
 </details>
