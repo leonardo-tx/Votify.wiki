@@ -85,7 +85,6 @@ mvn clean install
 
 #### Entre no diretório raiz do projeto:
 ```
-cd votify-api
 mvn clean install
 mvn spring-boot:run -pl votify-api
 ```
