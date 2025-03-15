@@ -34,3 +34,6 @@ Os casos de uso designados para cada membro nesse ciclo são:
 **Victor Matheus Paiva Vianna**
 - Arquitetura do projeto inicial (Concluído)
 - Resgatar usuário específico pelo id (Concluído) [Opcional / Não prioritária]
+
+# Sprints TP2
+Depois da experiência no TP1, os sprints agora se tornaram semanais, sendo designado geralmente uma tarefa para cada membro.
