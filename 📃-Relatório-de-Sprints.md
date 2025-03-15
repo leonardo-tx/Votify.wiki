@@ -4,18 +4,18 @@ O primeiro sprint tem um foco geral em relação a estruturação inicial e das 
 Os casos de uso designados para cada membro nesse ciclo são:
 
 **André Augusto Ferrarez**
-- Resgatar Enquetes ativas (Em andamento)
-- Resgatar Enquete específica (Em andamento)
+- Resgatar Enquetes ativas (Não concluído)
+- Resgatar Enquete específica (Não concluído)
 
 **Bruno Thales dos Santos**
 - Não conseguiu participar do primeiro sprint
 
 **Jonathan de Oliveira Scottini**
 - Criação de Enquetes (Concluído)
-- Validação de E-mail (Em andamento)
+- Validação de E-mail (Não concluído)
 
 **José Luiz Barbosa Costa**
-- Edição de Enquetes (Em andamento)
+- Edição de Enquetes (Não concluído)
 
 **Leonardo Rego Teixeira**
 - Cadastro de Usuário (Concluído)
@@ -28,7 +28,7 @@ Os casos de uso designados para cada membro nesse ciclo são:
 
 **Maitê Mota Belo de Souza Silva**
 - Recuperar Senha (Concluído)
-- Cancelar Enquete (Em andamento)
+- Cancelar Enquete (Não concluído)
 - Logout de usuário (Concluído) [Opcional / Não prioritária]
 
 **Victor Matheus Paiva Vianna**
