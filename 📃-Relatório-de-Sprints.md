@@ -15,7 +15,7 @@ Os casos de uso designados para cada membro nesse ciclo são:
 - Validação de E-mail (Não concluído)
 
 **José Luiz Barbosa Costa**
-- Edição de Enquetes (Não concluído)
+- Edição de Enquetes (Não concluído) [Motivo: Problemas pessoais]
 
 **Leonardo Rego Teixeira**
 - Cadastro de Usuário (Concluído)
