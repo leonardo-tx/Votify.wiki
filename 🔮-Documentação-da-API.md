@@ -96,8 +96,6 @@ Um endpoint com foco em operações de autenticação do usuário
 
 ### POST /register
 Registra um novo usuário.
-
-Requisição:
 ```ts
 {
   userName: string,
@@ -129,6 +127,47 @@ Retorno BadRequest (400):
   success: false,
   data: null,
   errorCode: "user.name.empty" | "user.name.invalid.length" | "user.name.invalid.character" | "user.name.invalid" | "user.name.already.exists" | "email.empty" | "email.invalid.length" | "email.invalid" | "email.already.exists" | "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes" | "name.empty" | "name.invalid.length" | "name.invalid"
+  errorMessage: string
+}
+```
+
+### POST /login
+Entra no Sistema com as credenciais de um Usuário.
+```ts
+{
+  email: string,
+  password: string
+}
+```
+
+Retorno OK (200):
+
+OBS: O retorno dá os seguintes cookies: refresh_token e access_token
+```ts
+{
+  success: true,
+  data: null,
+  errorCode: null,
+  errorMessage: null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  success: false,
+  data: null,
+  errorCode: "login.already.logged",
+  errorMessage: string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  success: false,
+  data: null,
+  errorCode: "login.unauthorized",
   errorMessage: string
 }
 ```
