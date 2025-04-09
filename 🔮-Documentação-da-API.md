@@ -6,6 +6,7 @@ Existem algumas observações importantes:
 - Todos os retornos da API seguem a mesma estrutura.
 - Existem atualmente dois cookies utilizados pela API, o access_token e o refresh_token.
 - A API apenas trabalha com JSON.
+- Possuir um access_token inválido automaticamente dá um BadRequest 400 com o errorCode access.token.invalid
 
 ## Endpoint de Usuários (/users)
 Um endpoint simples que tem como foco resgatar informações dos usuários ou na modificação do usuário atual.
@@ -86,7 +87,7 @@ Retorno Unauthorized (401):
 {
   success: false,
   data: null,
-  errorCode: "common.unauthorized" | "access.token.expired" | "access.token.invalid",
+  errorCode: "common.unauthorized" | "access.token.expired",
   errorMessage: string
 }
 ```
@@ -142,7 +143,7 @@ Entra no Sistema com as credenciais de um Usuário.
 
 Retorno OK (200):
 
-OBS: O retorno dá os seguintes cookies: refresh_token e access_token
+OBS: O retorno dá os seguintes cookies: refresh_token e access_token.
 ```ts
 {
   success: true,
@@ -168,6 +169,56 @@ Retorno Unauthorized (401):
   success: false,
   data: null,
   errorCode: "login.unauthorized",
+  errorMessage: string
+}
+```
+
+### POST /logout
+Faz o logout do Usuário no Sistema.
+
+Retorno OK (200):
+
+OBS: O retorno dá os seguintes cookies: refresh_token e access_token.
+```ts
+{
+  success: true,
+  data: null,
+  errorCode: null,
+  errorMessage: null
+}
+```
+
+### POST /refresh-tokens
+Regenera os tokens atuais, tanto o access_token, quanto o refresh_token. Necessário apenas o cookie refresh_token
+
+Retorno OK (200):
+
+OBS: O retorno dá os seguintes cookies: refresh_token e access_token.
+```ts
+{
+  success: true,
+  data: null,
+  errorCode: null,
+  errorMessage: null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  success: false,
+  data: null,
+  errorCode: "refresh.token.invalid",
+  errorMessage: string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  success: false,
+  data: null,
+  errorCode: "refresh.token.expired",
   errorMessage: string
 }
 ```
