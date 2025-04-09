@@ -222,3 +222,65 @@ Retorno Unauthorized (401):
   errorMessage: string
 }
 ```
+
+### POST /forgot-password
+Pede para a API o reset de senha (Esqueci minha senha).
+
+Obs: Atualmente não há implementação de serviço de e-mail, então o código é retornado na mesma requisição por enquanto
+```ts
+{
+  email: string
+}
+```
+
+Retorno OK (200):
+```ts
+{
+  success: true,
+  data: {
+    code: string,
+    expirationMinutes: number
+  },
+  errorCode: null,
+  errorMessage: null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  success: false,
+  data: null,
+  errorCode: "password.reset.request.exists" | "password.reset.email.not.found",
+  errorMessage: string
+}
+```
+
+### POST /reset-password
+Reseta a senha, através do código recebido no esqueci minha senha
+```ts
+{
+  code: string,
+  newPassword: string
+}
+```
+
+Retorno OK (200):
+```ts
+{
+  success: true,
+  data: null,
+  errorCode: null,
+  errorMessage: null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  success: false,
+  data: null,
+  errorCode: "password.reset.code.invalid" | "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes",
+  errorMessage: string
+}
+```
