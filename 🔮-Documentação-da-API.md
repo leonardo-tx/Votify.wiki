@@ -284,3 +284,6 @@ Retorno BadRequest (400):
   errorMessage: string
 }
 ```
+
+## Endpoint de Enquetes (/polls)
+A ser adicionado...
