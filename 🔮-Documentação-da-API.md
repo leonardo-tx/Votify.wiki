@@ -58,3 +58,26 @@ Retorno Unauthorized (401):
   errorMessage: string
 }
 ```
+
+### DELETE /me
+Deleta o usuário autenticado atual.
+
+Retorno OK (200):
+```ts
+{
+  success: true,
+  data: null,
+  errorCode: null,
+  errorMessage: null
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  success: false,
+  data: null,
+  errorCode: "common.unauthorized" | "access.token.expired",
+  errorMessage: string
+}
+```
