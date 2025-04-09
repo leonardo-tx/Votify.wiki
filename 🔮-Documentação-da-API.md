@@ -5,6 +5,7 @@ Existem algumas observações importantes:
 - Para poder utilizar endpoints que são autenticados, é necessário possuir um cookie válido com o nome access_token.
 - Todos os retornos da API seguem a mesma estrutura.
 - Existem atualmente dois cookies utilizados pela API, o access_token e o refresh_token.
+- A API apenas trabalha com JSON.
 
 ## Endpoint de Usuários (/users)
 Um endpoint simples que tem como foco resgatar informações dos usuários ou na modificação do usuário atual.
@@ -62,7 +63,7 @@ Retorno Unauthorized (401):
 {
   success: false,
   data: null,
-  errorCode: "common.unauthorized" | "access.token.expired",
+  errorCode: "common.unauthorized" | "access.token.expired" | "access.token.invalid",
   errorMessage: string
 }
 ```
@@ -85,7 +86,49 @@ Retorno Unauthorized (401):
 {
   success: false,
   data: null,
-  errorCode: "common.unauthorized" | "access.token.expired",
+  errorCode: "common.unauthorized" | "access.token.expired" | "access.token.invalid",
+  errorMessage: string
+}
+```
+
+## Endpoint de Autenticação (/auth)
+Um endpoint com foco em operações de autenticação do usuário
+
+### POST /register
+Registra um novo usuário.
+
+Requisição:
+```ts
+{
+  userName: string,
+  name: string,
+  email: string,
+  password: string
+}
+```
+
+Retorno Created (201):
+```ts
+{
+  success: true,
+  data: {
+    id: number,
+    userName: string,
+    name: string,
+    email: string,
+    role: string
+  },
+  errorCode: null,
+  errorMessage: null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  success: false,
+  data: null,
+  errorCode: "user.name.empty" | "user.name.invalid.length" | "user.name.invalid.character" | "user.name.invalid" | "user.name.already.exists" | "email.empty" | "email.invalid.length" | "email.invalid" | "email.already.exists" | "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes" | "name.empty" | "name.invalid.length" | "name.invalid"
   errorMessage: string
 }
 ```
