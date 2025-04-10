@@ -1,5 +1,9 @@
 # Sprints TP1
-
+Status utilizados:
+- Não começou: A issue não foi inicializada.
+- Começou: A issue foi inicializada.
+- Quase concluído: A issue está quase feita.
+- Concluído: Issue concluída com sucesso no Sprint.
 ## 1º Sprint (10/02/2025 até 13/03/2025)
 O primeiro sprint tem um foco geral em relação a estruturação inicial e das funcionalidades básicas do projeto Votify.
 
