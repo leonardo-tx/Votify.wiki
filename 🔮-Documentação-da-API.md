@@ -1,4 +1,4 @@
-# 🔮 Documentação da API
+# Documentação da API
 Esse documento descreve todos os endpoints presentes na branch main
 
 Existem algumas observações importantes:
