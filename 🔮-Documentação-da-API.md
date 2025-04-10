@@ -400,7 +400,7 @@ Retorno OK (200):
 {
   "success": true,
   "data": {
-    content [
+    "content" [
       {
         "id": number,
         "title": string,
@@ -410,12 +410,12 @@ Retorno OK (200):
         "responsibleId": number
       }
     ],
-    pageNumber: number,
-    pageSize: number,
-    totalElements: number,
-    totalPages: number,
-    first: bool,
-    last: bool
+    "pageNumber": number,
+    "pageSize": number,
+    "totalElements": number,
+    "totalPages": number,
+    "first": bool,
+    "last": bool
   },
   "errorCode": null,
   "errorMessage": null
@@ -440,7 +440,7 @@ Retorno OK (200):
 {
   "success": true,
   "data": {
-    content [
+    "content" [
       {
         "id": number,
         "title": string,
@@ -450,12 +450,12 @@ Retorno OK (200):
         "responsibleId": number
       }
     ],
-    pageNumber: number,
-    pageSize: number,
-    totalElements: number,
-    totalPages: number,
-    first: bool,
-    last: bool
+    "pageNumber": number,
+    "pageSize": number,
+    "totalElements": number,
+    "totalPages": number,
+    "first": bool,
+    "last": bool
   },
   "errorCode": null,
   "errorMessage": null
