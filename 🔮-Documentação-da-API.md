@@ -17,26 +17,26 @@ Resgata um usuário através de um ID Long. Pode retornar o e-mail e o cargo, ca
 Retorno OK (200):
 ```ts
 {
-  success: true,
-  data: {
-    id: number,
-    name: string,
-    userName: string,
-    email: string | null,
-    role: string | null
+  "success": true,
+  "data": {
+    "id": number,
+    "name": string,
+    "userName": string,
+    "email": string | null,
+    "role": string | null
   },
-  errorCode: null,
-  errorMessage: null
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
 Retorno BadRequest (400):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "user.not.found",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "user.not.found",
+  "errorMessage": string
 }
 ```
 
@@ -46,26 +46,26 @@ Resgata o usuário autenticado atual.
 Retorno OK (200):
 ```ts
 {
-  success: true,
-  data: {
-    id: number,
-    name: string,
-    userName: string,
-    email: string,
-    role: string
+  "success": true,
+  "data": {
+    "id": number,
+    "name": string,
+    "userName": string,
+    "email": string,
+    "role": string
   },
-  errorCode: null,
-  errorMessage: null
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
 Retorno Unauthorized (401):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "common.unauthorized" | "access.token.expired" | "access.token.invalid",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired" | "access.token.invalid",
+  "errorMessage": string
 }
 ```
 
@@ -75,20 +75,20 @@ Deleta o usuário autenticado atual.
 Retorno OK (200):
 ```ts
 {
-  success: true,
-  data: null,
-  errorCode: null,
-  errorMessage: null
+  "success": true,
+  "data": null,
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
 Retorno Unauthorized (401):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "common.unauthorized" | "access.token.expired",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired",
+  "errorMessage": string
 }
 ```
 
@@ -99,36 +99,36 @@ Um endpoint com foco em operações de autenticação do usuário
 Registra um novo usuário.
 ```ts
 {
-  userName: string,
-  name: string,
-  email: string,
-  password: string
+  "userName": string,
+  "name": string,
+  "email": string,
+  "password": string
 }
 ```
 
 Retorno Created (201):
 ```ts
 {
-  success: true,
-  data: {
-    id: number,
-    userName: string,
-    name: string,
-    email: string,
-    role: string
+  "success": true,
+  "data": {
+    "id": number,
+    "userName": string,
+    "name": string,
+    "email": string,
+    "role": string
   },
-  errorCode: null,
-  errorMessage: null
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
 Retorno BadRequest (400):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "user.name.empty" | "user.name.invalid.length" | "user.name.invalid.character" | "user.name.invalid" | "user.name.already.exists" | "email.empty" | "email.invalid.length" | "email.invalid" | "email.already.exists" | "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes" | "name.empty" | "name.invalid.length" | "name.invalid"
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "user.name.empty" | "user.name.invalid.length" | "user.name.invalid.character" | "user.name.invalid" | "user.name.already.exists" | "email.empty" | "email.invalid.length" | "email.invalid" | "email.already.exists" | "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes" | "name.empty" | "name.invalid.length" | "name.invalid"
+  "errorMessage": string
 }
 ```
 
@@ -136,8 +136,8 @@ Retorno BadRequest (400):
 Entra no Sistema com as credenciais de um Usuário.
 ```ts
 {
-  email: string,
-  password: string
+  "email": string,
+  "password": string
 }
 ```
 
@@ -146,30 +146,30 @@ Retorno OK (200):
 OBS: O retorno dá os seguintes cookies: refresh_token e access_token.
 ```ts
 {
-  success: true,
-  data: null,
-  errorCode: null,
-  errorMessage: null
+  "success": true,
+  "data": null,
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
 Retorno BadRequest (400):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "login.already.logged",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "login.already.logged",
+  "errorMessage": string
 }
 ```
 
 Retorno Unauthorized (401):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "login.unauthorized",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "login.unauthorized",
+  "errorMessage": string
 }
 ```
 
@@ -181,10 +181,10 @@ Retorno OK (200):
 OBS: O retorno dá os seguintes cookies: refresh_token e access_token.
 ```ts
 {
-  success: true,
-  data: null,
-  errorCode: null,
-  errorMessage: null
+  "success": true,
+  "data": null,
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
@@ -196,30 +196,30 @@ Retorno OK (200):
 OBS: O retorno dá os seguintes cookies: refresh_token e access_token.
 ```ts
 {
-  success: true,
-  data: null,
-  errorCode: null,
-  errorMessage: null
+  "success": true,
+  "data": null,
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
 Retorno BadRequest (400):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "refresh.token.invalid",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "refresh.token.invalid",
+  "errorMessage": string
 }
 ```
 
 Retorno Unauthorized (401):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "refresh.token.expired",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "refresh.token.expired",
+  "errorMessage": string
 }
 ```
 
@@ -229,30 +229,30 @@ Pede para a API o reset de senha (Esqueci minha senha).
 Obs: Atualmente não há implementação de serviço de e-mail, então o código é retornado na mesma requisição por enquanto
 ```ts
 {
-  email: string
+  "email": string
 }
 ```
 
 Retorno OK (200):
 ```ts
 {
-  success: true,
-  data: {
-    code: string,
-    expirationMinutes: number
+  "success": true,
+  "data": {
+    "code": string,
+    "expirationMinutes": number
   },
-  errorCode: null,
-  errorMessage: null
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
 Retorno BadRequest (400):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "password.reset.request.exists" | "password.reset.email.not.found",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "password.reset.request.exists" | "password.reset.email.not.found",
+  "errorMessage": string
 }
 ```
 
@@ -260,30 +260,131 @@ Retorno BadRequest (400):
 Reseta a senha, através do código recebido no esqueci minha senha
 ```ts
 {
-  code: string,
-  newPassword: string
+  "code": string,
+  "newPassword": string
 }
 ```
 
 Retorno OK (200):
 ```ts
 {
-  success: true,
-  data: null,
-  errorCode: null,
-  errorMessage: null
+  "success": true,
+  "data": null,
+  "errorCode": null,
+  "errorMessage": null
 }
 ```
 
 Retorno BadRequest (400):
 ```ts
 {
-  success: false,
-  data: null,
-  errorCode: "password.reset.code.invalid" | "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes",
-  errorMessage: string
+  "success": false,
+  "data": null,
+  "errorCode": "password.reset.code.invalid" | "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes",
+  "errorMessage": string
 }
 ```
 
 ## Endpoint de Enquetes (/polls)
-A ser adicionado...
+Um endpoint focado em operações com as enquetes.
+
+### POST
+Cria uma nova enquete, precisa estar autenticado para utilizar.
+```ts
+{
+  "title": string,
+  "description": string,
+  "startDate": string | null, // ISO Format
+  "endDate": string, // ISO Format
+  "userRegistration": bool,
+  "choiceLimitPerUser": number,
+  "voteOptions": [
+    {
+      "name": string
+  ]
+}
+```
+
+Retorno Created (201):
+```ts
+{
+  "success": true,
+  "data": {
+    "title": string,
+    "description": string,
+    "startDate": string, // ISO Format
+    "endDate": string, // ISO Format
+    "userRegistration": bool,
+    "choiceLimitPerUser": number,
+    "voteOptions": [
+      {
+        "name": string
+      }
+    ]
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.title.empty" | "poll.title.invalid.length" | "poll.description.empty" | "poll.description.invalid.length" | "poll.vote.options.empty" | "poll.vote.options.invalid.length" | "poll.invalid.choice.limit.per.user" | "poll.date.empty" | "poll.date.invalid" | "vote.option.name.empty" | "vote.option.name.invalid.length",
+  "errorMessage": string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired",
+  "errorMessage": string
+}
+```
+
+### POST /{id}/vote
+Vota em uma enquete. Precisa estar autenticado. O voto é representado por um número inteiro (2^32).
+Exemplos:
+- Quando o usuário vota na primeira opção, o primeiro bit é ligado, representando o inteiro 1.
+- Quando o usuário vota na primeira e segunda opção, os dois primeiros bits são ligados, representando o inteiro 3.
+- Quando o usuário vota na terceira opção, o terceiro bit é ligado, representando o inteiro 4.
+```ts
+{
+  "value": number
+}
+```
+
+Retorno Created (201):
+```ts
+{
+  "success": true,
+  "data": number,
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.voted.already" | "poll.not.found" | "poll.vote.empty" | "poll.vote.invalid" | "poll.vote.out.of.date.interval",
+  "errorMessage": string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired",
+  "errorMessage": string
+}
+```
