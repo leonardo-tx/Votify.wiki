@@ -1,6 +1,6 @@
 # Sprints TP1
 
-## 1º Sprint
+## 1º Sprint (10/02/2025 até 13/03/2025)
 O primeiro sprint tem um foco geral em relação a estruturação inicial e das funcionalidades básicas do projeto Votify.
 
 Os casos de uso designados para cada membro nesse ciclo são:
