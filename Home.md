@@ -104,6 +104,7 @@ mvn spring-boot:run -pl votify-api
 #### Entre no diretório raiz do projeto:
 ```bash
 cd votify-web
+yarn install # Ou npm install
 yarn run build # Ou npm run build
 yarn run start # Ou npm run start
 ```
