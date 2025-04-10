@@ -92,18 +92,19 @@ mvn clean install
   <summary><strong>4. Executar a API</strong></summary>
 
 #### Entre no diretório raiz do projeto:
-```
+```bash
 mvn clean install -DskipTests
 mvn spring-boot:run -pl votify-api
 ```
 </details>
 
 <details>
-  <summary><strong>5. Executar o Console</strong></summary>
+  <summary><strong>5. Executar o Servidor WEB</strong></summary>
 
 #### Entre no diretório raiz do projeto:
-```
-mvn clean install -DskipTests
-mvn clean compile exec:java -pl votify-console
+```bash
+cd votify-web
+yarn run build # Ou npm run build
+yarn run start # Ou npm run start
 ```
 </details>
