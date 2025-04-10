@@ -29,7 +29,9 @@ O Votify é composto por um sistema modular com os seguintes módulos:
 
 - **votify-api**: Responsável pelos endpoints REST da aplicação.
 - **votify-core**: Contém a lógica de domínio, entidades, repositórios e serviços.
-- **votify-console**: (Opcional) Aplicação de console para testar chamadas à API.
+- **votify-dto**: Contém as DTO's utilizadas pela API.
+- **votify-test**: Onde há todos os testes do projeto.
+- **votify-web**: Aplicação web.
 
 </details>
 
@@ -42,6 +44,7 @@ Para rodar o projeto, é necessário ter instalado:
 - **Maven** (para build e gerenciamento de dependências)
 - **MySQL** (para o banco de dados; certifique-se de ter um schema, por exemplo, `votifydb`)
 - **Git** (para controle de versão)
+- **Yarn** ou **NPM** (para executar o projeto web)
 
 </details>
 
@@ -51,40 +54,25 @@ Para rodar o projeto, é necessário ter instalado:
 ### 3.1 Clonando o Repositório
 ```bash
 git clone https://github.com/leonardo-tx/Votify.git
-cd votify
+cd Votify
 ```
 
 ### 3.2 Configurando o Banco de Dados
-#### Criar e Adicionar ao arquivo application.properties com as configurações abaixo
-#### Criar ele dentro do seguinte path "votify-api/src/main/resources"
+#### No projeto há três template de configurações do projeto: 
+- application.properties (Afeta a configuração geral)
+- application-dev.properties (Afeta a configuração apenas do ambiente de desenvolvimento)
+- application-prod.properties (Afeta a configuração apenas do ambiente de produção)
 
-```
-#Configurações da aplicação
-spring.application.name=votify-api
-server.port=sua_porta
+#### Também há 2 arquivos SQL, para colocar dados no início: 
+- data-dev.sql (Afeta os dados iniciais apenas do ambiente de desenvolvimento)
+- data-prod.sql (Afeta os dados iniciais apenas do ambiente de produção)
 
-# Configurações do banco de dados
-spring.datasource.url=jdbc:mysql://localhost:3306/votifydb?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&useTimezone=true&serverTimezone=UTC
-spring.datasource.username=seu_usuário
-spring.datasource.password=sua_senha
-spring.jpa.show-sql=true
-spring.jpa.generate-ddl=true
-spring.jpa.hibernate.ddl-auto=create # Para testes usar o create, fora desse ambiente, utilize "update".
-spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+Todos os arquivos se encontram em votify-api/src/main/resources
 
-# Configurações do aplicativo
-app.token.access-token-max-age=900 # Tempo em segundos
-app.token.refresh-token-max-age=2419200 # Tempo em segundos
-app.token.refresh-token-secret=sua_chave_para_o_refresh_token
-app.cookie.http-only=true
-app.cookie.secure=true
-app.cookie.path=/
-app.password-reset.expiration-minutes=15
-```
 ### 3.3 Build do Projeto
 #### Na raiz do projeto, execute:
-```
-mvn clean install
+```bash
+mvn clean install # Adicione o parâmetro -DskipTests para pular os testes
 ```
 </details>
 
