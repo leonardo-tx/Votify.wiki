@@ -132,7 +132,7 @@ OBS: Semana de AT's
 - Nada para fazer
 
 **Luís Miguel Silva Amorim**
-- Editar informações do usuário (Começou)
+- Editar informações do usuário (Quase concluído)
 
 **Maitê Mota Belo de Souza Silva**
 - Cancelar Enquete (Quase concluído)
