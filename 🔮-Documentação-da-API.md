@@ -310,12 +310,15 @@ Retorno Created (201):
 {
   "success": true,
   "data": {
+    "id": number,
     "title": string,
     "description": string,
     "startDate": string, // ISO Format
     "endDate": string, // ISO Format
     "userRegistration": bool,
     "choiceLimitPerUser": number,
+    "responsibleId": number,
+    "votedOption": number,
     "voteOptions": [
       {
         "name": string
@@ -385,6 +388,86 @@ Retorno Unauthorized (401):
   "success": false,
   "data": null,
   "errorCode": "common.unauthorized" | "access.token.expired",
+  "errorMessage": string
+}
+```
+
+### GET /user/{userId}
+Resgata as enquetes de um Usuário específico.
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": {
+    content [
+      {
+        "id": number,
+        "title": string,
+        "description": string,
+        "startDate": string, // ISO Format
+        "endDate": string, // ISO Format
+        "responsibleId": number
+      }
+    ],
+    pageNumber: number,
+    pageSize: number,
+    totalElements: number,
+    totalPages: number,
+    first: bool,
+    last: bool
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.page.invalid.page" | "poll.page.length.invalid",
+  "errorMessage": string
+}
+```
+
+### GET /me
+Resgata as enquetes do Usuário autenticado atual.
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": {
+    content [
+      {
+        "id": number,
+        "title": string,
+        "description": string,
+        "startDate": string, // ISO Format
+        "endDate": string, // ISO Format
+        "responsibleId": number
+      }
+    ],
+    pageNumber: number,
+    pageSize: number,
+    totalElements: number,
+    totalPages: number,
+    first: bool,
+    last: bool
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.page.invalid.page" | "poll.page.length.invalid",
   "errorMessage": string
 }
 ```
