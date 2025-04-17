@@ -70,7 +70,7 @@ Retorno Unauthorized (401):
 ```
 
 ### PUT /me/info
-Edita informações gerais, como nome de usuário e nome
+Edita informações gerais do usuário atual, como nome de usuário e nome
 ```ts
 {
   "userName": string,
@@ -100,6 +100,89 @@ Retorno BadRequest (400):
   "success": false,
   "data": null,
   "errorCode": "user.name.empty" | "user.name.invalid.length" | "user.name.invalid.character" | "user.name.invalid" | "user.name.already.exists" | "name.empty" | "name.invalid.length" | "name.invalid"
+  "errorMessage": string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired",
+  "errorMessage": string
+}
+```
+
+### PUT /me/password
+Edita a senha do usuário atual
+```ts
+{
+  "oldPassword": string,
+  "newPassword": string
+}
+```
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": null,
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes" | "invalid.old.password",
+  "errorMessage": string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired",
+  "errorMessage": string
+}
+```
+
+### PUT /me/email
+Edita o e-mail do usuário atual
+```ts
+{
+  "email": string
+}
+```
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": {
+    "id": number,
+    "name": string,
+    "userName": string,
+    "email": string,
+    "role": string
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "email.empty" | "email.invalid.length" | "email.invalid" | "email.already.exists",
   "errorMessage": string
 }
 ```
