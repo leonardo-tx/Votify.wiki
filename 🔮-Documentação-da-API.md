@@ -64,7 +64,52 @@ Retorno Unauthorized (401):
 {
   "success": false,
   "data": null,
-  "errorCode": "common.unauthorized" | "access.token.expired" | "access.token.invalid",
+  "errorCode": "common.unauthorized" | "access.token.expired",
+  "errorMessage": string
+}
+```
+
+### PUT /me/info
+Edita informações gerais, como nome de usuário e nome
+```ts
+{
+  "userName": string,
+  "name": string
+}
+```
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": {
+    "id": number,
+    "name": string,
+    "userName": string,
+    "email": string,
+    "role": string
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "user.name.empty" | "user.name.invalid.length" | "user.name.invalid.character" | "user.name.invalid" | "user.name.already.exists" | "name.empty" | "name.invalid.length" | "name.invalid"
+  "errorMessage": string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired",
   "errorMessage": string
 }
 ```
