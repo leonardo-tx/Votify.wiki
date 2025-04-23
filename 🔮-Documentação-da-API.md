@@ -154,7 +154,9 @@ Retorno Unauthorized (401):
 ```
 
 ### PUT /me/email
-Edita o e-mail do usuário atual
+Faz uma requisição de mudança de e-mail do usuário atual. É necessário confirmar o e-mail para aplicar a mudança.
+
+OBS: Como não há um serviço de e-mail para o Votify, a API retorna em data uma string com o código de confirmação de e-mail.
 ```ts
 {
   "email": string
@@ -165,13 +167,7 @@ Retorno OK (200):
 ```ts
 {
   "success": true,
-  "data": {
-    "id": number,
-    "name": string,
-    "userName": string,
-    "email": string,
-    "role": string
-  },
+  "data": string,
   "errorCode": null,
   "errorMessage": null
 }
@@ -182,7 +178,7 @@ Retorno BadRequest (400):
 {
   "success": false,
   "data": null,
-  "errorCode": "email.empty" | "email.invalid.length" | "email.invalid" | "email.already.exists",
+  "errorCode": "email.empty" | "email.invalid.length" | "email.invalid" | "email.already.exists" | "pending.email.confirmation",
   "errorMessage": string
 }
 ```
@@ -224,7 +220,9 @@ Retorno Unauthorized (401):
 Um endpoint com foco em operações de autenticação do usuário
 
 ### POST /register
-Registra um novo usuário.
+Registra um novo usuário. É necessário confirmar o e-mail após o cadastro, se não a conta é deletada
+
+OBS: Como não há um serviço de e-mail para o Votify, a API retorna em data uma string com o código de confirmação de e-mail.
 ```ts
 {
   "userName": string,
@@ -243,7 +241,8 @@ Retorno Created (201):
     "userName": string,
     "name": string,
     "email": string,
-    "role": string
+    "role": string,
+    "confirmationCode": string
   },
   "errorCode": null,
   "errorMessage": null
@@ -286,7 +285,7 @@ Retorno BadRequest (400):
 {
   "success": false,
   "data": null,
-  "errorCode": "login.already.logged",
+  "errorCode": "login.already.logged" | "pending.email.confirmation",
   "errorMessage": string
 }
 ```
@@ -409,6 +408,45 @@ Retorno BadRequest (400):
   "success": false,
   "data": null,
   "errorCode": "password.reset.code.invalid" | "password.empty" | "password.invalid.length" | "password.invalid.character" | "password.invalid.bytes",
+  "errorMessage": string
+}
+```
+
+### POST /confirm-email
+Confirma um e-mail específico. No caso de uma edição de e-mail, é possível enviar um e-mail nulo caso o usuário esteja autenticado.
+```ts
+{
+  "code": string,
+  "email": string | null
+}
+```
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": null,
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "email.confirmation.code.invalid" | "email.already.confirmed",
+  "errorMessage": string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired",
   "errorMessage": string
 }
 ```
