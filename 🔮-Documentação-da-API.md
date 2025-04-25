@@ -455,7 +455,9 @@ Retorno Unauthorized (401):
 Um endpoint focado em operações com as enquetes.
 
 ### GET /user/{userId}
-Resgata as enquetes de um Usuário específico.
+Resgata as enquetes de um Usuário específico. O endpoint possui as seguintes variáveis de URL:
+- page: A página a ser resgatada. (Opcional)
+- size: O tamanho da página. (Opcional)
 
 Retorno OK (200):
 ```ts
@@ -495,7 +497,9 @@ Retorno BadRequest (400):
 ```
 
 ### GET /me
-Resgata as enquetes do Usuário autenticado atual.
+Resgata as enquetes do Usuário autenticado atual. O endpoint possui as seguintes variáveis de URL:
+- page: A página a ser resgatada. (Opcional)
+- size: O tamanho da página. (Opcional)
 
 Retorno OK (200):
 ```ts
@@ -530,6 +534,49 @@ Retorno BadRequest (400):
   "success": false,
   "data": null,
   "errorCode": "poll.page.invalid.page" | "poll.page.length.invalid",
+  "errorMessage": string
+}
+```
+
+### GET /search
+Resgata as enquetes com base no título. O endpoint possui as seguintes variáveis de URL:
+- title: O texto a ser buscado. (Requerido)
+- page: A página a ser resgatada. (Opcional)
+- size: O tamanho da página. (Opcional)
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": {
+    "content" [
+      {
+        "id": number,
+        "title": string,
+        "description": string,
+        "startDate": string, // ISO Format
+        "endDate": string, // ISO Format
+        "responsibleId": number
+      }
+    ],
+    "pageNumber": number,
+    "pageSize": number,
+    "totalElements": number,
+    "totalPages": number,
+    "first": bool,
+    "last": bool
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.page.invalid.page" | "poll.page.length.invalid" | "poll.title.search.empty",
   "errorMessage": string
 }
 ```
