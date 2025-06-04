@@ -6,9 +6,8 @@ Existem algumas observações importantes:
 - Todos os retornos da API seguem a mesma estrutura.
 - Existem atualmente dois cookies utilizados pela API, o access_token e o refresh_token.
 - A API apenas trabalha com JSON.
-- Possuir um access_token inválido automaticamente dá um BadRequest 400 com o errorCode access.token.invalid
 
-## Endpoint de Usuários (/users)
+## Endpoint de Usuários (/api/users)
 Um endpoint simples que tem como foco resgatar informações dos usuários ou na modificação do usuário atual.
 
 ### GET /{id}
@@ -216,7 +215,7 @@ Retorno Unauthorized (401):
 }
 ```
 
-## Endpoint de Autenticação (/auth)
+## Endpoint de Autenticação (/api/auth)
 Um endpoint com foco em operações de autenticação do usuário
 
 ### POST /register
@@ -451,7 +450,7 @@ Retorno Unauthorized (401):
 }
 ```
 
-## Endpoint de Enquetes (/polls)
+## Endpoint de Enquetes (/api/polls)
 Um endpoint focado em operações com as enquetes.
 
 ### GET /user/{userId}
