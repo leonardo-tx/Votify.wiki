@@ -1,4 +1,4 @@
-# Sprints TP1
+# Sprints
 Status utilizados:
 - Não começou: A issue não foi inicializada.
 - Começou: A issue foi inicializada.
@@ -41,10 +41,9 @@ Os casos de uso designados para cada membro nesse ciclo são:
 - Arquitetura do projeto inicial (Concluído)
 - Resgatar usuário específico pelo id (Concluído) [Opcional / Não prioritária]
 
-# Sprints TP2
-Depois da experiência no TP1, os sprints agora se tornaram quase semanais, sendo designado geralmente uma tarefa para cada membro.
-
 ## 2º Sprint (17/03/2025 até 23/03/2025)
+Depois da experiência do primeiro sprint, os sprints agora se tornaram quase semanais, sendo designado geralmente uma tarefa para cada membro.
+
 O segundo sprint tem um foco na construção inicial do servidor WEB, do desenvolvimento de features não feitas e de novas features.
 
 OBS Geral: Esse sprint não obteve muito resultado, principalmente por conta dos prazos corridos de outras disciplinas.
@@ -140,3 +139,86 @@ OBS: Semana de AT's
 
 **Victor Matheus Paiva Vianna**
 - Página de login (Concluído)
+
+## 5º Sprint (11/04/2025 até 25/04/2025)
+O quinto sprint consistiu principalmente de tarefas mais complicadas de se fazer, então foi colocado um prazo de duas semanas.
+
+OBS: O Team Leader cometeu um erro ao dar uma tarefa de Página de criação da enquete que já tinha sido colocada para o Bruno, esse erro só foi percebido no mês de junho, como o da Maitê estava quase finalizado e o do Bruno não houve muito progresso, foi realocado a tarefa do Bruno para 'Contexto de Perfil'
+
+**André Augusto Ferrarez**
+- Resgatar Enquetes ativas (Quase concluído)
+- Resgatar Enquete específica (Quase concluído)
+- Página de visualização da enquete (Quase concluído)
+- Visualizar o registro de usuários (Não começou)
+
+**Bruno Thales dos Santos**
+- Resgatar usuário pelo username (Quase concluído)
+- Contexto de Perfil (Não começou)
+- Desenvolver sistema de tradução (Começou)
+
+**Jonathan de Oliveira Scottini**
+- Validação de E-mail (Quase concluído)
+- Esqueci minha senha e Confirmação de E-mail no front-end (Começou)
+
+**José Luiz Barbosa Costa**
+- Edição de Enquetes (Começou)
+- Página de registro (Começou)
+- Editar e Cancelar Enquete no front-end (Não começou)
+
+**Leonardo Rego Teixeira**
+- Visualização dos votos em tempo real (Quase concluído)
+
+**Luís Miguel Silva Amorim**
+- Editar informações do usuário (Concluído)
+- Perfil de Usuário (Não começou)
+
+**Maitê Mota Belo de Souza Silva**
+- Cancelar Enquete (Quase concluído)
+- Melhorar a validação de caracteres das enquetes (Não começou)
+- Desenvolver criação de enquete no front-end (Não começou)
+
+**Victor Matheus Paiva Vianna**
+- Pesquisar Enquete (Concluído)
+
+## 6º Sprint (29/04/2025 até 22/05/2025)
+O sexto sprint se constitui em finalização de tarefas e início da dockerização do projeto. O prazo desse sprint é longo especificamente para não sobrecarregar a equipe.
+
+**André Augusto Ferrarez**
+- Resgatar Enquetes ativas (Concluído)
+- Resgatar Enquete específica (Concluído)
+- Página de visualização da enquete (Concluído)
+- Visualizar o registro de usuários (Não começou)
+- Desenvolver página Sobre e melhorar suporte para dispositivos móveis (Não começou)
+
+**Bruno Thales dos Santos**
+- Resgatar usuário pelo username (Concluído) [Faltou os testes, a feature de Perfil de Usuário requeria]
+- Contexto de Perfil (Não começou)
+- Desenvolver sistema de tradução (Começou)
+- Adicionar comentários a enquete (Não começou)
+
+**Jonathan de Oliveira Scottini**
+- Validação de E-mail (Concluído)
+- Esqueci minha senha e Confirmação de E-mail no front-end (Quase concluído) [Em análise pelo Team Leader, para dar merge da melhor forma]
+- Banimento e Suspensão (Não começou)
+
+**José Luiz Barbosa Costa**
+- Edição de Enquetes (Quase concluído)
+- Página de registro (Quase concluído)
+- Editar e Cancelar Enquete no front-end (Começou)
+- Enquete de Quiz (Não começou)
+
+**Leonardo Rego Teixeira**
+- Visualização dos votos em tempo real (Quase concluído)
+- Dockerizar Projeto (Concluído)
+
+**Luís Miguel Silva Amorim**
+- Perfil de Usuário (Quase concluído)
+- Relatório Detalhado da Enquete (Não começou)
+
+**Maitê Mota Belo de Souza Silva**
+- Cancelar Enquete (Concluído)
+- Melhorar a validação de caracteres das enquetes (Quase concluído)
+- Desenvolver criação de enquete no front-end (Não começou)
+
+**Victor Matheus Paiva Vianna**
+- Usar serviço de e-mail (Quase concluído) [Em análise pelo Team Leader, para dar merge da melhor forma]
