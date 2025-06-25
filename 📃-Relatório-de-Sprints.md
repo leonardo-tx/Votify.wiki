@@ -157,7 +157,7 @@ OBS: O Team Leader cometeu um erro ao dar uma tarefa de Página de criação da 
 - Desenvolver sistema de tradução (Começou)
 
 **Jonathan de Oliveira Scottini**
-- Validação de E-mail (Quase concluído)
+- Validação de E-mail (Concluído)
 - Esqueci minha senha e Confirmação de E-mail no front-end (Começou)
 
 **José Luiz Barbosa Costa**
@@ -197,7 +197,6 @@ O sexto sprint se constitui em finalização de tarefas e início da dockerizaç
 - Adicionar comentários a enquete (Não começou)
 
 **Jonathan de Oliveira Scottini**
-- Validação de E-mail (Concluído)
 - Esqueci minha senha e Confirmação de E-mail no front-end (Quase concluído) [Em análise pelo Team Leader, para dar merge da melhor forma]
 - Banimento e Suspensão (Não começou)
 
@@ -222,3 +221,64 @@ O sexto sprint se constitui em finalização de tarefas e início da dockerizaç
 
 **Victor Matheus Paiva Vianna**
 - Usar serviço de e-mail (Quase concluído) [Em análise pelo Team Leader, para dar merge da melhor forma]
+
+## 7º Sprint (27/05/2025 até 25/06/2025)
+O sétimo sprint é o último. Ele se constitui em finalização de tarefas e adição do kubernetes e de melhorias no CI do projeto. Cada um recebeu duas tarefas, também foi criado 3 tarefas bônus que foram colocadas para quem quisesse ou tivesse tempo de fazer.
+
+Tarefas bônus:
+- Desenvolver o Helm (Concluído por Leonardo)
+- Configurar o Sonar (Concluído por Leonardo)
+- Unificar os logs (Não começou)
+
+Tarefa emergencial (Por conta do problema de CORS do Kubernetes):
+- Adicionar proxy (NGINX) (Concluído por Leonardo)
+
+**André Augusto Ferrarez**
+- Visualizar o registro de usuários (Quase concluído)
+- Desenvolver página Sobre e melhorar suporte para dispositivos móveis (Não começou)
+- Checar se o código atual tem 90% ou mais de cobertura [CI] (Concluído)
+- Configurar o acesso do serviço, como portas e IP do MySQL [Kubernetes] (Concluído)
+
+**Bruno Thales dos Santos**
+- Resgatar usuário pelo username (Concluído) [Faltou os testes, a feature de Perfil de Usuário requeria]
+- Contexto de Perfil (Não começou)
+- Desenvolver sistema de tradução (Começou)
+- Adicionar comentários a enquete (Não começou)
+- Geração de relatórios de teste [CI] (Concluído)
+- Configurar variáveis de ambiente e segredos [Kubernetes] (Concluído)
+
+**Jonathan de Oliveira Scottini**
+- Esqueci minha senha e Confirmação de E-mail no front-end (Concluído)
+- Banimento e Suspensão (Não começou)
+- Adicionar job de build dos dockerfiles [CI] (Concluído)
+- Criar o deployment do votify-web [Kubernetes] (Concluído)
+
+**José Luiz Barbosa Costa**
+- Edição de Enquetes (Quase concluído)
+- Página de registro (Quase concluído)
+- Editar e Cancelar Enquete no front-end (Começou)
+- Enquete de Quiz (Não começou)
+- Verificar se as imagens possuem vulnerabilidades [CI] (Concluído)
+- Configurar o acesso do serviço, como portas e IP do votify-web [Kubernetes] (Concluído)
+
+**Leonardo Rego Teixeira**
+- Visualização dos votos em tempo real (Concluído)
+- Fazer deploy das imagens ao Dockerhub [CI] (Concluído)
+- Refatoração do back-end (Concluído)
+
+**Luís Miguel Silva Amorim**
+- Perfil de Usuário (Quase concluído)
+- Relatório Detalhado da Enquete (Não começou)
+- Melhorar desempenho dos CI [CI] (Concluído)
+- Criar o deployment do votify-api [Kubernetes] (Concluído)
+
+**Maitê Mota Belo de Souza Silva**
+- Melhorar a validação de caracteres das enquetes (Quase concluído)
+- Desenvolver criação de enquete no front-end (Quase concluído)
+- Refatorar o job de teste [CI] (Concluído)
+- Configurar o acesso do serviço, como portas e IP do votify-api [Kubernetes] (Concluído)
+
+**Victor Matheus Paiva Vianna**
+- Usar serviço de e-mail (Concluído)
+- Vericar o codestyle [CI] (Concluído)
+- Criar o deployment do MySQL [Kubernetes] (Concluído)
