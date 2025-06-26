@@ -17,6 +17,19 @@ Os módulos foram divididos de forma a seguir um padrão DDD (Domain Driven Desi
 - **votify-infra** -> Requer: votify-core.
 - **votify-test** -> Depende de todos os módulos.
 
+## Fluxo do Projeto
+Existem múltiplos fluxos no projeto, aqui será citado alguns exemplos.
+
+### Usuário entra na página Home
+- Usuário requisita para o Proxy a página WEB /home.
+- Proxy envia requisição do usuário para o Servidor WEB.
+- O Servidor WEB precisa das informações da primeira página de enquetes ativas para gerar a página, então envia uma requisição para /api/polls/active por meio do Proxy.
+- Proxy envia requisição do Servidor WEB para a API.
+- API resgata os dados do banco de dados MySQL e retorna uma resposta para o Proxy.
+- Proxy envia os dados para o Servidor WEB.
+- Servidor WEB verifica que é um sucesso e monta a página WEB para o usuário, enviando para o Proxy.
+- Proxy envia a página /home para o usuário.
+
 ## Dependências externas
 O projeto possui dependências externas no qual são dependências obrigatórias:
 - MySQL: Utilizado para armazenar todas as informações das entidades, como usuários, enquetes e outros.
