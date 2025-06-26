@@ -725,7 +725,7 @@ Retorno Unauthorized (401):
 }
 ```
 
-## Endpoint de Enquetes Websocket
+## Endpoint de Enquetes Websocket (/ws)
 Um endpoint de operações em tempo real focado para enquetes.
 
 ### Inscrição (/receiver/polls/{id})
