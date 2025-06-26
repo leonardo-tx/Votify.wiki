@@ -63,3 +63,8 @@ Existem 3 docker composers:
 - TEST: Um ambiente seguro de testes para reprodução em qualquer ambiente
 
 O docker compose de teste é muito utilizado no workflow de teste do repositório, garantindo uma testabilidade fácil.
+
+## Segurança
+O projeto se utiliza de várias tecnologias para garantir a segurança dos usuários.
+- Tokens JWT: Utilizado para manter o usuário autenticado e garantir um token difícil de ser descoberto
+- Criptografia ByCrypt: As senhas dos usuários são criptografadas, de modo a proteger as senhas dos mesmos.
