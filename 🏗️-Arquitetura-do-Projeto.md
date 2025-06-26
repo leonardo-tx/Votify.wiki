@@ -59,6 +59,34 @@ sequenceDiagram
     deactivate Proxy
 ```
 
+### Usuário após o recebimento da página home
+- Usuário requisita para o Proxy por meio do axios para o endpoint /api/users/me.
+- Proxy envia requisição do Usuário para a API.
+- A API resgata os cookies da requisição e faz a verificação.
+- A verificação é um sucesso e a API resgata o usuário no banco de dados MySQL.
+- A API retorna os dados do Usuário para o Proxy.
+- O Proxy envia as informações do Usuário para o próprio.
+- A página do Usuário recebe a informação e muda reativamente a página, mostrando que ele está autenticado.
+```mermaid
+sequenceDiagram
+    actor Usuário
+    participant Front as Frontend (votify-web)
+    participant Proxy as Proxy (NGINX)
+    participant API as votify-api
+    participant BD as MySQL
+    
+    Usuário->>+Front: 1. Axios: GET /api/users/me
+    Front->>+Proxy: 2. Requisição API
+    Proxy->>+API: 3. Encaminha requisição
+    API->>API: 4. Verifica cookies (JWT)
+    API->>+BD: 5. SELECT * FROM users
+    BD-->>-API: 6. Dados do usuário
+    API-->>-Proxy: 7. 200 OK + JSON
+    Proxy-->>-Front: 8. Resposta
+    Front->>Front: 9. Atualização reativa (React)
+    Front-->>-Usuário: 10. UI atualizada
+```
+
 ## Dependências externas
 O projeto possui dependências externas no qual são dependências obrigatórias:
 - MySQL: Utilizado para armazenar todas as informações das entidades, como usuários, enquetes e outros.
