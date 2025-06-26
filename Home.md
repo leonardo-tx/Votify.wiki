@@ -22,21 +22,18 @@ O sistema tem como objetivo permitir enquetes / votações online de maneira fá
 - Luís Miguel Silva Amorim
 - Maitê Mota Belo de Souza Silva
 
-<details>
-  <summary><strong>1. Visão Geral do Projeto</strong></summary>
+### 1. Visão Geral do Projeto
 
 O Votify é composto por um sistema modular com os seguintes módulos:
 
 - **votify-api**: Responsável pelos endpoints REST da aplicação.
-- **votify-core**: Contém a lógica de domínio, entidades, repositórios e serviços.
+- **votify-core**: Contém a lógica de domínio, modelos, interfaces de repositório e serviços.
 - **votify-dto**: Contém as DTO's utilizadas pela API.
+- **votify-infra**: Contém as entidades do JPA e implementação dos repositórios
 - **votify-test**: Onde há todos os testes do projeto.
-- **votify-web**: Aplicação web.
+- **votify-web**: A aplicação web criado com React e Next.JS.
 
-</details>
-
-<details>
-  <summary><strong>2. Pré-requisitos e Dependências</strong></summary>
+### 2. Pré-requisitos e Dependências
 
 Para rodar o projeto, é necessário ter instalado:
 
@@ -46,48 +43,41 @@ Para rodar o projeto, é necessário ter instalado:
 - **Git** (para controle de versão)
 - **Yarn** ou **NPM** (para executar o projeto web)
 
-</details>
+### 3. Instalação e Configuração
 
-<details>
-  <summary><strong>3. Instalação e Configuração</strong></summary>
-
-### 3.1 Clonando o Repositório
+#### 3.1 Clonando o Repositório
 ```bash
 git clone https://github.com/leonardo-tx/Votify.git
 cd Votify
 ```
 
-### 3.2 Configurando o Banco de Dados
-#### No projeto há três template de configurações do projeto: 
+#### 3.2 Configurando o Banco de Dados
+No projeto há três template de configurações do projeto: 
 - application.properties (Afeta a configuração geral)
 - application-dev.properties (Afeta a configuração apenas do ambiente de desenvolvimento)
 - application-prod.properties (Afeta a configuração apenas do ambiente de produção)
 
-#### Também há 2 arquivos SQL, para colocar dados no início: 
+Também há 2 arquivos SQL, para colocar dados no início: 
 - data-dev.sql (Afeta os dados iniciais apenas do ambiente de desenvolvimento)
 - data-prod.sql (Afeta os dados iniciais apenas do ambiente de produção)
 
 Todos os arquivos se encontram em votify-api/src/main/resources
 
-### 3.3 Build do Projeto
-#### Na raiz do projeto, execute:
+#### 3.3 Build do Projeto
+Na raiz do projeto, execute:
 ```bash
 mvn clean install # Adicione o parâmetro -DskipTests para pular os testes
 ```
-</details>
 
-<details>
-  <summary><strong>4. Executar a API</strong></summary>
+### 4. Executar a API
 
 #### Entre no diretório raiz do projeto:
 ```bash
 mvn clean install -DskipTests
 mvn spring-boot:run -pl votify-api
 ```
-</details>
 
-<details>
-  <summary><strong>5. Executar o Servidor WEB</strong></summary>
+### 5. Executar o Servidor WEB
 
 #### Entre no diretório raiz do projeto:
 ```bash
@@ -96,4 +86,3 @@ yarn install # Ou npm install
 yarn run build # Ou npm run build
 yarn run start # Ou npm run start
 ```
-</details>
