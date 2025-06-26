@@ -32,4 +32,24 @@ O projeto usa o ambiente de testes JUnit 5 e Jqwik para executar os testes. O Vo
 
 O JUnit 5 é utilizado para testes mais estáticos sem necessidade de vários parâmetros, já o Jqwik é usado para facilitar testes parametrizados como em validações de e-mail, nome, senha e outros.
 
-Além do que foi citado, o projeto também inclui análise do SonarCloud no Maven para garantir que Pull Requests novos possuam pelo menos 80% de cobertura em novo código. Também todos os Pull Requests são construídos, testados e verificados para garantir que a funcionalidade nova não quebrará o sistema atual.
+Além do que foi citado, o projeto também inclui análise do SonarCloud no Maven para garantir que Pull Requests novos possuam pelo menos 80% de cobertura em novo código. Também todos os Pull Requests são construídos, testados e verificados pelo Github Actions para garantir que a funcionalidade nova não quebrará o sistema atual.
+
+Para testes de integração, foi utilizado o Selenium para testar o projeto como um todo, sendo feito interações na página Web de modo a simular os usuários em uma aplicação real.
+
+## Deploy do Projeto
+O projeto possui duas imagens que foram criadas utilizando Dockerfile, elas são disponibilizadas no Dockerhub, sendo criadas a partir de um workflow manual no projeto chamada de deploy.yml.
+- Imagem votify-api: https://hub.docker.com/repository/docker/byces/votify-api/general
+- Imagem votify-web: https://hub.docker.com/repository/docker/byces/votify-web/general
+
+Além disso, o projeto possui diversas formas de executar a aplicação em container, tanto por docker-compose quanto por kubernetes.
+
+### Kubernetes
+De modo a facilitar o deploy do projeto a diversos ambientes, foi criado um empacotamento helm que se encontra em /helm/votify, no qual configura e gerencia os pods.
+
+No namespace é criado 4 pods:
+- API do Votify
+- Sevidor WEB do Votify
+- Proxy NGINX
+- Banco de dados MySQL
+
+O pacote é altamente configurável e é utilizado apenas para o ambiente de produção.
