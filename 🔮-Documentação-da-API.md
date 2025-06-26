@@ -39,6 +39,36 @@ Retorno BadRequest (400):
 }
 ```
 
+### GET /username/{username}
+Resgata um usuário através de um username. Pode retornar o e-mail e o cargo, caso o Usuário que esteja requisitando seja um Moderador ou Administrador.
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": {
+    "id": number,
+    "name": string,
+    "userName": string,
+    "email": string | null,
+    "role": string | null
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "user.not.found",
+  "errorMessage": string
+}
+```
+
+
 ### GET /me
 Resgata o usuário autenticado atual.
 
