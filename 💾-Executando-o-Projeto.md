@@ -2,7 +2,11 @@
 
 Existem algumas formas de rodar a aplicação do Votify, as mais recomendadas são as que usam container por conta da facilidade, como Kubernetes e Docker, porém, também é possível executar tudo manualmente, o que é mais trabalhoso.
 
-Nesse tópico será mostrado apenas como executar pelo Kubernetes utilizando o Helm e pelo composer do Docker.
+Nesse tópico será mostrado apenas como executar pelo Kubernetes utilizando o Helm e pelo composer do Docker. Porém antes de iniciar, é necessário clonar o projeto com o seguinte comando:
+```bash
+git clone git@github.com:leonardo-tx/Votify.git # Ou https://github.com/leonardo-tx/Votify.git
+cd Votify
+```
 
 ## Executando pelo Kubernetes / Helm (Recomendado para Produção)
 Com o serviço de kubernetes já executando na máquina, você deverá ir em /helm/votify e executar o seguinte comando:
