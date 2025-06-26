@@ -55,7 +55,7 @@ No namespace é criado 4 pods:
 O pacote é altamente configurável e é utilizado apenas para o ambiente de produção.
 
 ### Docker Compose
-O Docker Compose foi utilizado principalmente para facilitar o desenvolvimento do projeto, facilitando a criação do aplicativo completo de modo a testar.
+O Docker Compose foi utilizado principalmente para facilitar o desenvolvimento do projeto, facilitando a criação do aplicativo completo de modo a testar. Os arquivos relacionados a docker ficam em /docker
 
 Existem 3 docker composers:
 - DEV: Executa o projeto em modo desenvolvimento, com hot reload para o front-end
