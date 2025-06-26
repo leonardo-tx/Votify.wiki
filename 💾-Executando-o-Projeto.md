@@ -14,7 +14,7 @@ Com o serviço de kubernetes já executando na máquina, você deverá ir em /he
 helm install votify . -n votify --create-namespace
 ```
 
-O comando irá instalar e executar todas as partes da arquitetura do projeto (Servidor WEB, API, NGINX e MySQL)
+O comando irá instalar e executar todas as partes da arquitetura do projeto (Servidor WEB, API, NGINX e MySQL). As imagens do Votify são resgatadas do DockerHub, já que estão testadas e prontas para execução em produção
 
 ## Executando pelo Docker (Recomendado para Desenvolvimento)
 
