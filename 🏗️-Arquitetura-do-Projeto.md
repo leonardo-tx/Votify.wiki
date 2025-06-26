@@ -26,3 +26,10 @@ O projeto possui dependências externas no qual são dependências obrigatórias
 A API se utiliza do framework SpringBoot por ser uma ferramenta sólida para a criação de endpoints e para o gerenciamento de serviços internos do projeto, facilitando o desenvolvimento das funcionalidades.
 
 Também é utilizado o JPA para facilitar a comunicação com o banco de dados MySQL, removendo a necessidade de criar diversos comandos SQL.
+
+## Estratégia de testes
+O projeto usa o ambiente de testes JUnit 5 e Jqwik para executar os testes. O Votify requer uma cobertura de testes mínima de 90% para manter a robustez da aplicação e evitar possíveis erros. O JaCoCo é utilizado para gerar a cobertura dos testes em arquivo.
+
+O JUnit 5 é utilizado para testes mais estáticos sem necessidade de vários parâmetros, já o Jqwik é usado para facilitar testes parametrizados como em validações de e-mail, nome, senha e outros.
+
+Além do que foi citado, o projeto também inclui análise do SonarCloud no Maven para garantir que Pull Requests novos possuam pelo menos 80% de cobertura em novo código. Também todos os Pull Requests são construídos, testados e verificados para garantir que a funcionalidade nova não quebrará o sistema atual.
