@@ -795,6 +795,49 @@ Retorno Unauthorized (401):
 }
 ```
 
+### DELETE /cancel/{id}
+Cancela uma enquete do usuário atual. Deleta caso a enquete não tenha começado, arquiva caso tenha começado.
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": null,
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.not.found",
+  "errorMessage": string
+}
+```
+
+Retorno Unauthorized (401):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "common.unauthorized" | "access.token.expired",
+  "errorMessage": string
+}
+```
+
+Retorno Forbidden (403):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.not.owner",
+  "errorMessage": string
+}
+```
+
 ## Endpoint de Enquetes Websocket (/ws)
 Um endpoint de operações em tempo real focado para enquetes.
 
