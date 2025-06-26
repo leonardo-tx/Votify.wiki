@@ -256,7 +256,7 @@ Tarefa emergencial (Por conta do problema de CORS do Kubernetes):
 **José Luiz Barbosa Costa**
 - Edição de Enquetes (Quase concluído)
 - Página de registro (Quase concluído)
-- Editar e Cancelar Enquete no front-end (Começou)
+- Editar e Cancelar Enquete no front-end (Quase concluído)
 - Enquete de Quiz (Não começou)
 - Verificar se as imagens possuem vulnerabilidades [CI] (Concluído)
 - Configurar o acesso do serviço, como portas e IP do votify-web [Kubernetes] (Concluído)
@@ -267,7 +267,7 @@ Tarefa emergencial (Por conta do problema de CORS do Kubernetes):
 - Refatoração do back-end (Concluído)
 
 **Luís Miguel Silva Amorim**
-- Perfil de Usuário (Quase concluído)
+- Perfil de Usuário (Concluído)
 - Relatório Detalhado da Enquete (Não começou)
 - Melhorar desempenho dos CI [CI] (Concluído)
 - Criar o deployment do votify-api [Kubernetes] (Concluído)
