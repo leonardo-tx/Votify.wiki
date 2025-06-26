@@ -593,6 +593,7 @@ Cria uma nova enquete, precisa estar autenticado para utilizar.
   "voteOptions": [
     {
       "name": string
+    }
   ]
 }
 ```
