@@ -79,8 +79,8 @@ sequenceDiagram
     actor Usuário
     participant Front as Frontend (votify-web)
     participant Proxy as Proxy (NGINX)
-    participant API as votify-api
-    participant BD as MySQL
+    participant API as API (votify-api)
+    participant BD as Banco de Dados (MySQL)
     
     Usuário->>+Front: 1. Axios: GET /api/users/me
     Front->>+Proxy: 2. Requisição API
