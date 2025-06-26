@@ -274,7 +274,7 @@ Tarefa emergencial (Por conta do problema de CORS do Kubernetes):
 
 **Maitê Mota Belo de Souza Silva**
 - Melhorar a validação de caracteres das enquetes (Quase concluído)
-- Desenvolver criação de enquete no front-end (Quase concluído)
+- Desenvolver criação de enquete no front-end (Concluído)
 - Refatorar o job de teste [CI] (Concluído)
 - Configurar o acesso do serviço, como portas e IP do votify-api [Kubernetes] (Concluído)
 
