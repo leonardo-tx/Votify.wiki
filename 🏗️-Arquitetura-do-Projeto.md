@@ -20,6 +20,13 @@ Os módulos foram divididos de forma a seguir um padrão DDD (Domain Driven Desi
 ## Fluxo do Projeto
 Existem múltiplos fluxos no projeto, aqui será citado alguns exemplos.
 
+Termos:
+- Proxy / NGINX: Referente ao proxy do projeto que utiliza NGINX
+- API / votify-api: Referente a API que processa os dados e se comunica com o banco de dados
+- Banco de dados / MySQL: Referente ao banco de dados do projeto que utiliza MySQL
+- votify-web (Servidor WEB): Referente ao servidor WEB
+- votify-web (Frontend): Referente a página web do usuário que pode mudar reativamente
+
 ### Usuário entra na página Home
 - Usuário requisita para o Proxy a página WEB /home.
 - Proxy envia requisição do usuário para o Servidor WEB.
@@ -60,13 +67,13 @@ sequenceDiagram
 ```
 
 ### Usuário após o recebimento da página home
-- Usuário requisita para o Proxy por meio do axios para o endpoint /api/users/me.
+- Usuário requisita para o Proxy por meio do axios do Frontend para o endpoint /api/users/me.
 - Proxy envia requisição do Usuário para a API.
 - A API resgata os cookies da requisição e faz a verificação.
 - A verificação é um sucesso e a API resgata o usuário no banco de dados MySQL.
 - A API retorna os dados do Usuário para o Proxy.
 - O Proxy envia as informações do Usuário para o próprio.
-- A página do Usuário recebe a informação e muda reativamente a página, mostrando que ele está autenticado.
+- O Frontend recebe a informação e muda reativamente a página, mostrando que ele está autenticado.
 ```mermaid
 sequenceDiagram
     actor Usuário
