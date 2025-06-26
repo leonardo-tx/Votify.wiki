@@ -1,30 +1,30 @@
 # Funcionalidades a serem implementadas
 
 ## 1.​ Cadastro e Autenticação de Usuários:
-- Registro de novos usuários com validação de email.
-- Login seguro com autenticação via email e senha.
+- Registro de novos usuários com validação de email. ✅
+- Login seguro com autenticação via email e senha. ✅
 - Recuperação de senha e funcionalidades de segurança (autenticação
-multifatorial, caso necessário).
+multifatorial, caso necessário). ✅
 
 ## 2.​ Criação de Votações:
 - Usuários podem criar novas votações definindo o título, descrição, data
-de início e término, e opções de votação.
-- Suporte para votação com múltiplas opções ou apenas uma opção de escolha.
-- Opções de votação anônima ou com registro dos usuários que participaram.
+de início e término, e opções de votação. ✅
+- Suporte para votação com múltiplas opções ou apenas uma opção de escolha. ✅
+- Opções de votação anônima ou com registro dos usuários que participaram. ✅ (Internamente existe o registro, mas ainda não é disponibilizado pela API)
 
 ## 3.​ Participação nas Votações:
 - Usuários podem visualizar as votações abertas e participar das que estão
-disponíveis.
-- O sistema verifica se o usuário já votou, evitando votos duplicados.
+disponíveis. ✅
+- O sistema verifica se o usuário já votou, evitando votos duplicados. ✅
 - Possibilidade de votar em uma única opção ou, em alguns casos, múltiplas
-opções, dependendo do tipo de votação configurada.
+opções, dependendo do tipo de votação configurada. ✅
 
 ## 4.​ Visualização de Resultados:
 - Resultados em tempo real, com gráficos de barras ou pizza, para mostrar a
-distribuição dos votos.
-- Atualização automática dos resultados conforme os votos são registrados.
+distribuição dos votos. ✅ (Os resultados são em tempo real, mas falta os gráficos)
+- Atualização automática dos resultados conforme os votos são registrados. ✅
 - Relatórios detalhados de votos, incluindo total de participantes e opções mais
-votadas.
+votadas. ✅
 
 ## 5.​ Controle de Privacidade e Anonimato:
 - Opção para as votações serem anônimas (sem registro de quem votou) ou
@@ -41,8 +41,8 @@ encerrar.
 - Alerta quando os resultados estiverem disponíveis.
 
 ## 7.​ Gestão de Votações:
-- Administradores podem gerenciar as votações criadas, com a opção de editar ou
-cancelar enquetes ativas.
+- Criador da enquete pode gerenciar as votações criadas, com a opção de editar ou
+cancelar enquetes ativas. ✅ (Apenas cancelar, pela API)
 - Controle sobre o tempo de duração da votação, com possibilidade de extender
 ou finalizar prematuramente, conforme necessidade.
 - Funcionalidade de remoção de votos inválidos, caso haja alguma suspeita de
@@ -50,9 +50,9 @@ manipulação ou fraude.
 
 ## 8.​ Controle de Acesso e Permissões:
 - Definição de permissões para diferentes tipos de usuários (administradores,
-votantes, etc.).
-- Administradores podem editar e excluir votações, enquanto votantes só podem
-participar e visualizar resultados.
+votantes, etc.). ✅
+- O criador da enquete pode editar e excluir votações, enquanto votantes só podem
+participar e visualizar resultados. ✅
 - Restrição de acesso a certas votações, caso o administrador deseje limitar a
 participação (por exemplo, apenas para usuários autenticados ou convidados).
 
