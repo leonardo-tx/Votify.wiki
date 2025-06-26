@@ -11,3 +11,24 @@ helm install votify . -n votify --create-namespace
 O comando irá instalar e executar todas as partes da arquitetura do projeto (Servidor WEB, API, NGINX e MySQL)
 
 ## Executando pelo Docker (Recomendado para Desenvolvimento)
+
+Há atualmente três dockers compose para o projeto, cada um engloba um ambiente diferente. Todos eles se encontram no diretório /docker.
+- PROD: Lança todas as partes da arquitetura e executa todo o projeto em modo de produção.
+- DEV: Lança todas as partes da arquitetura e executa todo o projeto em modo de desenvolvimento. Com a adição de Hot Reload para o ambiente WEB.
+- TEST: Lança todas as partes da arquitetura e cria um grid selenium para executar todos os testes disponíveis.
+
+É possível executar eles pelo Intellij de modo facilitado ou com os seguintes comandos:
+```bash
+# Executar ambiente de produção (Requer variáveis)
+DB_PASSWORD=Admin@123
+REFRESH_TOKEN_SECRET=V3RY_$ECRET_REFRESH_TOKEN_KEYyui943yriy384u5yu385ygu83
+MAIL_HOST=smtp.gmail.com
+MAIL_USERNAME=mailvotify@gmail.com
+MAIL_PASSWORD=colocar_a_senha_do_app
+MAIL_PORT=587
+docker-compose -f docker-compose.yml up --build
+# Executar ambiente de desenvolvimento
+docker-compose -f docker-compose.dev.yml up --build
+# Executar ambiente de testes
+docker-compose -f docker-compose.test.yml up --build --abort-on-container-exit
+```
