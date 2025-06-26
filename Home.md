@@ -22,18 +22,7 @@ O sistema tem como objetivo permitir enquetes / votações online de maneira fá
 - Luís Miguel Silva Amorim
 - Maitê Mota Belo de Souza Silva
 
-### 1. Visão Geral do Projeto
-
-O Votify é composto por um sistema modular com os seguintes módulos:
-
-- **votify-api**: Responsável pelos endpoints REST da aplicação.
-- **votify-core**: Contém a lógica de domínio, modelos, interfaces de repositório e serviços.
-- **votify-dto**: Contém as DTO's utilizadas pela API.
-- **votify-infra**: Contém as entidades do JPA e implementação dos repositórios
-- **votify-test**: Onde há todos os testes do projeto.
-- **votify-web**: A aplicação web criado com React e Next.JS.
-
-### 2. Pré-requisitos e Dependências
+### 1. Pré-requisitos e Dependências
 
 Para rodar o projeto, é necessário ter instalado:
 
@@ -44,15 +33,15 @@ Para rodar o projeto, é necessário ter instalado:
 - **Yarn** (para executar o projeto web)
 - **NGINX** (serve como proxy para o cliente se comunicar com os serviços e o serviços se comunicarem entre si)
 
-### 3. Instalação e Configuração
+### 2. Instalação e Configuração
 
-#### 3.1 Clonando o Repositório
+#### 2.1 Clonando o Repositório
 ```bash
 git clone https://github.com/leonardo-tx/Votify.git
 cd Votify
 ```
 
-#### 3.2 Configurando o Banco de Dados
+#### 2.2 Configurando o Banco de Dados
 No projeto há três template de configurações do projeto: 
 - application.properties (Afeta a configuração geral)
 - application-dev.properties (Afeta a configuração apenas do ambiente de desenvolvimento)
@@ -64,13 +53,13 @@ Também há 2 arquivos SQL, para colocar dados no início:
 
 Todos os arquivos se encontram em votify-api/src/main/resources
 
-#### 3.3 Build do Projeto
+#### 2.3 Build do Projeto
 Na raiz do projeto, execute:
 ```bash
 mvn clean install # Adicione o parâmetro -DskipTests para pular os testes
 ```
 
-### 4. Executar a API
+### 3. Executar a API
 
 #### Entre no diretório raiz do projeto:
 ```bash
@@ -78,7 +67,7 @@ mvn clean install -DskipTests
 mvn spring-boot:run -pl votify-api
 ```
 
-### 5. Executar o Servidor WEB
+### 4. Executar o Servidor WEB
 
 #### Entre no diretório raiz do projeto:
 ```bash
