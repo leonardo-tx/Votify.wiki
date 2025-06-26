@@ -185,7 +185,6 @@ Retorno Unauthorized (401):
 ### PUT /me/email
 Faz uma requisição de mudança de e-mail do usuário atual. É necessário confirmar o e-mail para aplicar a mudança.
 
-OBS: Como não há um serviço de e-mail para o Votify, a API retorna em data uma string com o código de confirmação de e-mail.
 ```ts
 {
   "email": string
@@ -196,7 +195,7 @@ Retorno OK (200):
 ```ts
 {
   "success": true,
-  "data": string,
+  "data": null,
   "errorCode": null,
   "errorMessage": null
 }
@@ -270,8 +269,7 @@ Retorno Created (201):
     "userName": string,
     "name": string,
     "email": string,
-    "role": string,
-    "confirmationCode": string
+    "role": string
   },
   "errorCode": null,
   "errorMessage": null
