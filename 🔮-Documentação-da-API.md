@@ -604,6 +604,48 @@ Retorno BadRequest (400):
 }
 ```
 
+### GET /active
+Resgata as enquetes ativas. O endpoint possui as seguintes variáveis de URL:
+- page: A página a ser resgatada. (Opcional)
+- size: O tamanho da página. (Opcional)
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": {
+    "content" [
+      {
+        "id": number,
+        "title": string,
+        "description": string,
+        "startDate": string, // ISO Format
+        "endDate": string, // ISO Format
+        "responsibleId": number
+      }
+    ],
+    "pageNumber": number,
+    "pageSize": number,
+    "totalElements": number,
+    "totalPages": number,
+    "first": bool,
+    "last": bool
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.page.invalid.page" | "poll.page.length.invalid",
+  "errorMessage": string
+}
+```
+
 ### GET /search
 Resgata as enquetes com base no título. O endpoint possui as seguintes variáveis de URL:
 - title: O texto a ser buscado. (Requerido)
