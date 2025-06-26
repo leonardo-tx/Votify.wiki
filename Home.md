@@ -41,7 +41,8 @@ Para rodar o projeto, é necessário ter instalado:
 - **Maven** (para build e gerenciamento de dependências)
 - **MySQL** (para o banco de dados; certifique-se de ter um schema, por exemplo, `votifydb`)
 - **Git** (para controle de versão)
-- **Yarn** ou **NPM** (para executar o projeto web)
+- **Yarn** (para executar o projeto web)
+- **NGINX** (serve como proxy para o cliente se comunicar com os serviços e o serviços se comunicarem entre si)
 
 ### 3. Instalação e Configuração
 
