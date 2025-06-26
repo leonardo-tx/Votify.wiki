@@ -453,6 +453,45 @@ Retorno Unauthorized (401):
 ## Endpoint de Enquetes (/api/polls)
 Um endpoint focado em operações com as enquetes.
 
+### GET /{id}
+Resgata a enquete com base no identificador.
+
+Retorno OK (200):
+```ts
+{
+  "success": true,
+  "data": {
+    "id": number,
+    "title": string,
+    "description": string,
+    "startDate": string, // ISO Format
+    "endDate": string, // ISO Format
+    "userRegistration": bool,
+    "choiceLimitPerUser": number,
+    "responsibleId": number,
+    "votedOption": number,
+    "voteOptions": [
+      {
+        "name": string,
+        "count": number
+      }
+    ]
+  },
+  "errorCode": null,
+  "errorMessage": null
+}
+```
+
+Retorno BadRequest (400):
+```ts
+{
+  "success": false,
+  "data": null,
+  "errorCode": "poll.not.found",
+  "errorMessage": string
+}
+```
+
 ### GET /user/{userId}
 Resgata as enquetes de um Usuário específico. O endpoint possui as seguintes variáveis de URL:
 - page: A página a ser resgatada. (Opcional)
@@ -614,7 +653,8 @@ Retorno Created (201):
     "votedOption": number,
     "voteOptions": [
       {
-        "name": string
+        "name": string,
+        "count": number
       }
     ]
   },
@@ -682,5 +722,32 @@ Retorno Unauthorized (401):
   "data": null,
   "errorCode": "common.unauthorized" | "access.token.expired",
   "errorMessage": string
+}
+```
+
+## Endpoint de Enquetes Websocket
+Um endpoint de operações em tempo real focado para enquetes.
+
+### Inscrição (/receiver/polls/{id})
+Recebe atualizações da enquete, como votos em tempo real ou edições.
+
+Retorno:
+```ts
+{
+  "id": number,
+  "title": string,
+  "description": string,
+  "startDate": string, // ISO Format
+  "endDate": string, // ISO Format
+  "userRegistration": bool,
+  "choiceLimitPerUser": number,
+  "responsibleId": number,
+  "votedOption": number,
+  "voteOptions": [
+    {
+      "name": string,
+      "count": number
+    }
+  ]
 }
 ```
