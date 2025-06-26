@@ -53,3 +53,13 @@ No namespace é criado 4 pods:
 - Banco de dados MySQL
 
 O pacote é altamente configurável e é utilizado apenas para o ambiente de produção.
+
+### Docker Compose
+O Docker Compose foi utilizado principalmente para facilitar o desenvolvimento do projeto, facilitando a criação do aplicativo completo de modo a testar.
+
+Existem 3 docker composers:
+- DEV: Executa o projeto em modo desenvolvimento, com hot reload para o front-end
+- PROD: Executa o projeto em modo produção, usando tudo disponível que seria usado em produção
+- TEST: Um ambiente seguro de testes para reprodução em qualquer ambiente
+
+O docker compose de teste é muito utilizado no workflow de teste do repositório, garantindo uma testabilidade fácil.
