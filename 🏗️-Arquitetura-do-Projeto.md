@@ -147,3 +147,14 @@ O docker compose de teste é muito utilizado no workflow de teste do repositóri
 O projeto se utiliza de várias tecnologias para garantir a segurança dos usuários.
 - Tokens JWT: Utilizado para manter o usuário autenticado e garantir um token difícil de ser descoberto
 - Criptografia ByCrypt: As senhas dos usuários são criptografadas, de modo a proteger as senhas dos mesmos.
+
+## Github Actions (CI/CD)
+Para garantir que as entregas de funcionalidades não quebrem o projeto e possuam uma consistência de qualidade pedida, foi criado múltiplos workflows com diversas propostas para melhorar o desenvolvimento e garantir a qualidade do produto.
+- pull-java-ci.yml: Workflow acionado quando há a criação ou atualização de um Pull Request, útil para validar se uma nova funcionalidade está segura para ser mesclada com a branch principal. Executa testes, build, verificação de cobertura de código, vulnerabilidades e análise do Sonar.
+- java-ci.yml: Workflow acionado quando há uma atualização na branch principal. Executa testes, build, verificação de cobertura de código, vulnerabilidades, análise do Sonar e faz upload do badge de coverage para o repositório.
+- sonar.yml: Responsável por permitir a análise do SonarCloud.
+- test.yml: Responsável por executar testes, cria artefatos com screenshots de testes falhos do Selenium e gera um relatório.
+- coverage.yml: Responsável por garantir a cobertura mínima de 90%.
+- docker-vuln-scan.yml: Responsável por analisar possíveis vulnerabilidades nas imagens Docker.
+- build-docker-files.yml: Verifica se a construção da imagens Dockerfile é feita com sucesso.
+- deploy.yml: Workflow manual que faz o deploy das imagens DockerFile do repositório principal para o DockerHub, utiliza o ambiente prod
