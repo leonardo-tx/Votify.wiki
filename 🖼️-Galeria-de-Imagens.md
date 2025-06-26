@@ -1,5 +1,5 @@
 # Galeria de Imagens
-Nessa seção está sreenshots da página Web do projeto Votify.
+Nessa seção está screenshots da página Web do projeto Votify.
 
 ## Busca de Enquetes
 ![Texto Alternativo](https://github.com/leonardo-tx/Votify/blob/images/images/PesquisaEnquete.png)
