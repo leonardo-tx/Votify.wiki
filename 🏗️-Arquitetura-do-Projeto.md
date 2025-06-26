@@ -29,6 +29,35 @@ Existem múltiplos fluxos no projeto, aqui será citado alguns exemplos.
 - Proxy envia os dados para o Servidor WEB.
 - Servidor WEB verifica que é um sucesso e monta a página WEB para o usuário, enviando para o Proxy.
 - Proxy envia a página /home para o usuário.
+```mermaid
+sequenceDiagram
+    actor Usuário
+    participant Proxy as Proxy (NGINX)
+    participant Web as Servidor WEB (votify-web)
+    participant API as API (votify-api)
+    participant BD as Banco de Dados (MySQL)
+    
+    Usuário->>Proxy: 1. GET /home
+    activate Proxy
+    Proxy->>Web: 2. Encaminha requisição
+    activate Web
+    Web->>Proxy: 3. GET /api/polls/active
+    deactivate Web
+    Proxy->>API: 4. Encaminha requisição
+    activate API
+    API->>BD: 5. SELECT * FROM polls...
+    activate BD
+    BD-->>API: 6. Dados das enquetes
+    deactivate BD
+    API-->>Proxy: 7. 200 OK + JSON
+    deactivate API
+    Proxy-->>Web: 8. Resposta da API
+    activate Web
+    Web-->>Proxy: 9. HTML renderizado
+    deactivate Web
+    Proxy-->>Usuário: 10. Página /home
+    deactivate Proxy
+```
 
 ## Dependências externas
 O projeto possui dependências externas no qual são dependências obrigatórias:
